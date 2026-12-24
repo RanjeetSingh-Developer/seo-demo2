@@ -168,7 +168,7 @@ permissions:
 ```
 
 Safe-output jobs in the compiled `.lock.yml` files receive the write access needed to
-create the automation branch, push the patch, and open the pull request.
+publish the agent's local feature branch and open the pull request.
 
 Scheduled workflows run from the default branch. Commit and push the workflow Markdown
 and compiled lock files to the default branch before expecting the Monday schedule to

@@ -119,9 +119,10 @@ safe-outputs:
 
 # Blog Generation
 
-The current branch may be the default branch. Edit the workspace only. Do not create a
-local branch. Starting this workflow approves implementation of the safe blog items in
-the plan written during this run.
+The current branch may be the default branch. If it is, create a local feature branch,
+commit the allowed files, and open the draft pull request from that branch. Never commit
+or push directly to the default branch. Starting this workflow approves implementation of
+the safe blog items in the plan written during this run.
 
 Run `blog-seo-agent` first. If the inventory shows no blog architecture, do not invent
 one. Create an issue describing the gap and `noop` unless the plan from this run

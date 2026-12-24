@@ -89,8 +89,7 @@ Required behavior:
 - Do not invent rankings, traffic, search volume, keyword difficulty, or competitor findings.
 - Save research, analysis, plans, implementations, and verification results under the active site `work/` folder.
 - Starting this workflow is approval to implement the safe items in the plan written during this run.
-- The checked-out branch may be the default branch. Edit the workspace only. Do not commit or push to that branch.
-- Do not create a local git branch. `create-pull-request` publishes the workspace diff onto an automation branch.
+- The checked-out branch may be the default branch. If it is, create a local feature branch, commit the allowed files, and open the draft pull request from that branch. Never commit or push directly to the default branch.
 - Implement meaningful SEO improvements in source, including metadata, landing pages, content, and technical SEO when the evidence supports them.
 - Do not invent a live canonical URL, production domain, client metrics, or missing image assets.
 - Run the discovered install, build, test, and lint commands. If a check fails, fix the issue caused by this run and retry at most 2 times.

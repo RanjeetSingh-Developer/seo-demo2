@@ -123,12 +123,14 @@ Run technical analysis from source, write a plan under the active site `work/` f
 implement the safe technical fixes from that plan, verify, and open or update a draft
 pull request.
 
-The current branch may be the default branch. Edit the workspace only. Do not commit to
-the default branch and do not create a local branch. Starting this workflow approves
-implementation of the safe items in the plan written during this run.
+The current branch may be the default branch. If it is, create a local feature branch,
+commit the allowed files, and open the draft pull request from that branch. Never commit
+or push directly to the default branch. Starting this workflow approves implementation of
+the safe items in the plan written during this run.
 
-If an open `[SEO Technical]` pull request already exists, push the new verified changes
-to that pull request branch when the safe-output target allows it. Otherwise open one
-draft pull request. Never merge. Never deploy.
+If an open `[SEO Technical]` pull request already exists, check out that pull request
+branch, commit the new verified changes, and push with `push-to-pull-request-branch` when
+the safe-output target allows it. Otherwise open one draft pull request. Never merge.
+Never deploy.
 
 If verification still fails after 2 retries, `report_incomplete`.

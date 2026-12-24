@@ -12,10 +12,10 @@ the checked-out base branch.
 ## Git delivery
 - Edit the workspace. Do not commit or push to the base branch.
 - Local interactive runs stay on the current branch and then open a pull request.
-- GitHub Agentic Workflows publishes the workspace diff onto an automation branch.
-  Do not stop only because the current branch is `base_branch`.
-- Do not create a local branch unless the provider cannot publish a pull request any other way
-  and a human asked for a local branch.
+- GitHub Agentic Workflows requires a local feature branch and a local commit before
+  `create-pull-request`. If the current branch is `base_branch`, create a local branch,
+  commit the allowed files, and open the pull request from that branch.
+- Do not stop only because the current branch is `base_branch`.
 
 ## Order
 1. conflict-resolution-agent checks branch, working tree, and overlapping pull requests.

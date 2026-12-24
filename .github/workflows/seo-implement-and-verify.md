@@ -123,8 +123,9 @@ Run analysis if needed, write an implementation plan under the active site `work
 folder, then run `Seo Agent/workflows/seo-implementation.md`.
 
 Starting this workflow is approval to implement the safe items in the plan written
-during this run. The current branch may be the default branch. Edit the workspace only.
-Do not commit to the default branch and do not create a local branch.
+during this run. The current branch may be the default branch. If it is, create a local
+feature branch, commit the allowed files, and open the draft pull request from that
+branch. Never commit or push directly to the default branch.
 
 Open or update one draft pull request only after required verification passes.
 Never merge. Never deploy.

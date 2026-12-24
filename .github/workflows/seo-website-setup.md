@@ -41,10 +41,19 @@ Run `Seo Agent/workflows/website-setup.md`.
 Do not modify application source.
 
 The current branch may be the default branch. Write or refresh `Seo Agent/sites/<site-id>/`
-in the workspace. Do not commit to the default branch. `create-pull-request` publishes
-the configuration onto an automation branch.
+in the workspace.
 
-If an open `[SEO Setup]` pull request already exists, push to that pull request branch
-when allowed. Otherwise open a draft pull request.
+If the workspace is on the default branch:
+1. Create a local branch, for example `git checkout -b seo/setup-nourhan-portfolio`.
+2. Commit only `Seo Agent/sites/**`.
+3. Call `create-pull-request` once, with `branch` set to the current local branch.
+
+Do not commit to the default branch. Do not push.
+
+If an open `[SEO Setup]` pull request already exists, check out that pull request branch,
+commit the new files, and push with `push-to-pull-request-branch`. Otherwise open a draft
+pull request.
 
 If setup files are already complete and the fingerprint still matches, `noop`.
+If owner confirmation is still missing, keep `SETUP_INCOMPLETE` markers and still open
+the draft pull request.

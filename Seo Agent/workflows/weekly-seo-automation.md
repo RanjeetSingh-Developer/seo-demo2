@@ -16,8 +16,10 @@ branch is the configured base branch.
 ## Git delivery
 - Edit files in the checked-out workspace.
 - Do not commit or push to the base branch.
-- Do not create a local branch. GitHub Agentic Workflows publishes workspace changes onto
-  an automation branch and opens a pull request into the checked-out base branch.
+- If the current branch is the base branch, create a local feature branch, commit the
+  allowed files, and open the pull request from that branch. GitHub Agentic Workflows
+  publishes the committed branch and opens a pull request into the checked-out base
+  branch.
 - Never merge. Never deploy. Never force-push.
 - If an open pull request with the weekly title prefix already exists, stop and `noop`.
   Do not open a duplicate pull request.

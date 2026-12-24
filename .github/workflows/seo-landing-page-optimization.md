@@ -119,9 +119,10 @@ safe-outputs:
 
 # Landing Page Optimization
 
-The current branch may be the default branch. Edit the workspace only. Do not create a
-local branch. Starting this workflow approves implementation of the safe landing-page
-items in the plan written during this run.
+The current branch may be the default branch. If it is, create a local feature branch,
+commit the allowed files, and open the draft pull request from that branch. Never commit
+or push directly to the default branch. Starting this workflow approves implementation of
+the safe landing-page items in the plan written during this run.
 
 1. Run landing page analysis from source.
 2. Write an implementation plan under the active site `work/` folder.

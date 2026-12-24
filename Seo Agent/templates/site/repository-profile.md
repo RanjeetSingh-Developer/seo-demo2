@@ -21,5 +21,6 @@ last_discovery_date: {{REPLACE_ME}}
 ## Notes
 Discovery writes observed repository facts here. Do not hardcode a framework in agents.
 `working_branch: current` means local interactive runs keep the checked-out branch.
-GitHub Agentic Workflows publishes workspace edits onto an automation branch. Never commit
-implementation changes directly to `base_branch`.
+GitHub Agentic Workflows commits allowed edits on a local feature branch and publishes
+that branch through a pull request. Never commit implementation changes directly to
+`base_branch`.

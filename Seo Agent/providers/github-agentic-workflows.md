@@ -27,9 +27,11 @@ Start at `Seo Agent/AGENTS.md`. Then follow `core/framework-rules.md` and
 
 ## Git rules for this provider
 - Check out the branch selected for the run. Scheduled runs use the default branch.
-- The agent edits the workspace only. It does not commit or push.
-- Safe outputs create an automation branch and open or update one pull request into the
-  checked-out branch.
+- The agent may edit the workspace and create a local feature branch. It must not push.
+- If the current branch is the pull request base branch, create a local branch, commit
+  only allowed files, and call `create-pull-request` with that local branch name.
+- Safe outputs publish the committed local branch and open or update one pull request
+  into the checked-out branch.
 - Implementation may start from the default branch. Do not stop only because the current
   branch equals `base_branch`.
 - Keep pull requests in draft until a human marks them ready.

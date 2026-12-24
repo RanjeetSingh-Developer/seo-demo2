@@ -98,7 +98,8 @@ Required order: analysis, implementation plan, implementation, code verification
 SEO verification, build/test verification, conflict and diff verification, then a
 pull request into the checked-out base branch. Starting an implementation workflow
 approves the safe items in the plan produced during that run. GitHub Agentic Workflows
-publishes workspace edits onto an automation branch and does not commit to the base branch.
+commits allowed edits on a local feature branch, then publishes that branch through a
+pull request. It does not commit to the base branch.
 
 ## Make it yours
 

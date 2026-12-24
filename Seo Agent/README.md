@@ -41,7 +41,7 @@ For a repository-backed site, also run website setup. That discovers source fact
 ## Two execution modes
 
 1. First-time setup: discover the repository, write site configuration, and produce an initial audit. Do not change application source unless an implementation task is requested.
-2. Regular automation: load the saved site configuration, run only the agents the task needs, implement the safe items from the plan, verify them, and open or update a pull request into the checked-out base branch. GitHub Agentic Workflows publishes those edits from an automation branch.
+2. Regular automation: load the saved site configuration, run only the agents the task needs, implement the safe items from the plan, verify them, and open or update a pull request into the checked-out base branch. GitHub Agentic Workflows commits those edits on a local feature branch and publishes that branch through a pull request.
 
 ## Reuse on another site
 

@@ -24,9 +24,9 @@ success_criteria:
 
 1. Read `base_branch` and `working_branch` from `{site}/repository-profile.md`.
 2. Detect the current branch and record it.
-3. If this run is a GitHub Agentic Workflow, keep workspace edits uncommitted. Safe
-   outputs publish them onto an automation branch. Do not stop only because the current
-   branch equals `base_branch`.
+3. If this run is a GitHub Agentic Workflow and the current branch equals `base_branch`,
+   create a local feature branch and commit the allowed files before opening the pull
+   request. Do not stop only because the current branch equals `base_branch`.
 4. If this is a local interactive run and the current branch equals `base_branch`, do
    not commit to `base_branch`. Ask for a review branch or open a pull request from a
    new local branch only when the human asked for local git delivery.

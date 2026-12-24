@@ -31,8 +31,9 @@ check blocks the pull request until it is fixed or a human accepts the remaining
 
 Git rules:
 - Local interactive runs work on the current checked-out branch.
-- GitHub Agentic Workflows edits the workspace and publishes through safe outputs onto
-  an automation branch. The agent must not commit or push to the base branch.
+- GitHub Agentic Workflows edits the workspace, commits allowed files on a local feature
+  branch, and publishes through safe outputs. The agent must not commit or push to the
+  base branch.
 - Open or update one pull request into the checked-out base branch.
 - Never commit implementation changes directly to the base branch.
 - Never merge a pull request. Never deploy.
