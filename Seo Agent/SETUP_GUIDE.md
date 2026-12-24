@@ -112,7 +112,7 @@ only in that file. Do not add `engine` or `model` back to the individual workflo
 Current selection:
 
 ```yaml
-engine: gemini
+engine: codex
 ```
 
 To switch later, for example to Claude:
