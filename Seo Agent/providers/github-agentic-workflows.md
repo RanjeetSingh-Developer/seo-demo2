@@ -37,6 +37,13 @@ Start at `Seo Agent/AGENTS.md`. Then follow `core/framework-rules.md` and
 - Keep pull requests in draft until a human marks them ready.
 - Never merge. Never deploy.
 
+## Setup gate for unattended runs
+Interactive setup may wait for owner answers. GitHub Agentic Workflows cannot.
+When discovery files already exist, continue source-first work, record unconfirmed
+owner decisions as unknown, and do not call `report_incomplete` only because those
+decisions are pending. Never invent a production domain, metrics, competitors, or
+claims that source does not support.
+
 ## Runtime limits
 - One agent job per workflow. Run specialized agents sequentially inside that job by
   reading their Markdown files. Do not copy those files into the workflow body.

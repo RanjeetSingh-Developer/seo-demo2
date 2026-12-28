@@ -207,5 +207,6 @@ Required behavior:
 - Never merge. Never deploy.
 
 If an open `[SEO Weekly]` pull request already exists, the run is skipped before the agent starts.
-If setup cannot be completed, or verification still fails after retries, `report_incomplete`.
+If required discovery files are missing and cannot be created from repository evidence, or verification still fails after retries, `report_incomplete`.
+Pending owner confirmation of domain, audience, competitors, or claim permissions is not a blocker. Record those gaps and continue source-first implementation.
 If there is no safe source change to make, `noop`.

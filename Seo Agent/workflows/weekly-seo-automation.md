@@ -26,7 +26,11 @@ branch is the configured base branch.
 
 ## Order
 1. Load `AGENTS.md` and pass the setup gate. If `{site}` still has setup markers, run
-   `workflows/website-setup.md` first. Refresh discovery when the fingerprint is stale.
+   `workflows/website-setup.md` first and fill every field that repository evidence can
+   support. If the only remaining gaps are unconfirmed owner decisions, record those
+   gaps, continue source-first implementation, and do not call `report_incomplete`
+   solely because owner confirmation is pending. Refresh discovery when the fingerprint
+   is stale.
 2. Record framework, routing, pages, components, content sources, metadata, sitemap,
    robots, structured data, and validation commands from source. For ASP.NET Core MVC,
    include controllers, Razor views, shared layouts, and `wwwroot`.
@@ -59,6 +63,9 @@ branch is the configured base branch.
     pull request.
 
 ## Stop conditions
-- Setup cannot be completed from repository evidence.
+- Required discovery files are missing and cannot be created from repository evidence.
 - Required source inventory cannot be produced.
 - Verification still fails after 2 correction cycles.
+
+Pending owner confirmation of domain, audience, competitors, or claim permissions is
+not a stop condition for this unattended workflow.

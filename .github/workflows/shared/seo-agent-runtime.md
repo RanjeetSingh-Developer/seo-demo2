@@ -36,7 +36,10 @@ Git rules for GitHub Agentic Workflows:
 Starting an implementation or weekly workflow is approval to implement the safe items in
 the plan produced during that run. Human review happens on the pull request.
 
-If required files are missing and setup cannot complete from repository evidence, call
-`report_incomplete`. If there is nothing new to report or change, call `noop`.
+If required discovery files are missing and setup cannot complete from repository
+evidence, call `report_incomplete`. Pending owner confirmation of domain, audience,
+competitors, or claim permissions is not a blocker for source-first GitHub runs.
+Record those gaps, continue with repository evidence, and do not invent the missing
+decisions. If there is nothing new to report or change, call `noop`.
 If external research tools are unavailable, continue with repository analysis and record
 the limitation. Do not invent research results.

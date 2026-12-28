@@ -1,23 +1,22 @@
-<!-- SETUP_INCOMPLETE -->
 # Site profile
 
-company_name: Nourhan Mamdouh (portfolio identity in source; owner confirmation pending)
-domain: unknown; site index says not-yet-deployed
+company_name: Nourhan Mamdouh
+domain: undeployed; no production origin is present in this repository
 cms: no external CMS; repository-managed Angular templates and TypeScript data
 business_model: personal full-stack developer portfolio, as presented in source
-target_market: unknown; owner confirmation required
-competitors: not supplied; no competitor research performed
+target_market: unconfirmed; source copy addresses Full-Stack, Laravel, and Angular opportunities
+competitors: none supplied; competitor research stays out of scope until names are provided
 
 ## Evidence
 
-`src/index.html`, `src/app/core/config/portfolio.config.ts`, and the hero/contact templates present a Full-Stack Developer specializing in Laravel and Angular and accepting opportunities. These are observed website claims, not independently verified professional credentials. No contact details need to be copied into setup records; the existing config remains their source.
+`src/index.html`, `src/app/core/config/portfolio.config.ts`, and the hero/contact templates present a Full-Stack Developer specializing in Laravel and Angular and accepting opportunities. These are observed website claims, not independently verified professional credentials. Contact details stay in the existing config; they are not copied into this profile.
 
-## Owner confirmation required
+## Working defaults for unattended runs
 
-1. Confirm that this portfolio identity and current repository are the intended site.
-2. Supply the production origin, or confirm that the site remains undeployed.
-3. Confirm target geography, language, audience, and whether the primary goal is employment, freelance work, or both.
-4. Supply relevant competitor portfolios, or explicitly confirm that competitor research is out of scope.
-5. Confirm permission to use client-project names, screenshots, performance claims, and professional statistics before expanding them in copy or structured data.
+Owner confirmation is still welcome, but it is no longer required before source-first SEO work:
 
-Retain this marker until the owner resolves these fields. No market or competitors have been inferred from project locations.
+1. Use this repository and the portfolio identity already present in source.
+2. Treat the site as undeployed until a production origin is added to this file.
+3. Do not invent geography, language, or a ranked audience. Use the opportunity-inquiry copy already in source.
+4. Do not invent competitor portfolios.
+5. Do not expand client-project names, screenshots, performance claims, or professional statistics beyond what source already states.

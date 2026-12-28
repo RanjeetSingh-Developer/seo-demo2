@@ -11,7 +11,7 @@ When `default_site` is `none` and the request does not name a site, ask which si
 |---|---|---|---|
 | trackly | trackly.io | demo | Fictional B2B SaaS company used to demonstrate the pipeline. Not a real client. |
 | digisoftsolution | digisoftsolution.com | setup-incomplete | Public-source profile prepared, operational details await confirmation. |
-| nourhan-portfolio | not-yet-deployed | setup-incomplete | Repository discovery saved in `sites/nourhan-portfolio/`. Owner confirmation of domain, audience, strategy, voice, and claim permissions is pending. |
+| nourhan-portfolio | not-yet-deployed | setup-incomplete | Repository discovery is saved. Source-first automation may proceed. Production origin, audience ranking, competitors, and extra claim permissions remain unconfirmed. |
 
 Status values: `active` (real site, setup complete), `setup-incomplete`, `demo` (fictional data).
 
