@@ -11,7 +11,7 @@ minimum set of files a task needs.
 | 1 | Read the provider entry point | `CLAUDE.md`, `AGENTS.md`, or the custom system prompt |
 | 2 | Read global framework instructions | `core/framework-rules.md` |
 | 3 | Identify the active website | `sites/README.md` |
-| 4 | Pass the setup gate for that site | `{site}/*.md` (token scan only). Codebase setup may create repository config first. |
+| 4 | Pass the setup gate for that site | `{site}/*.md` (token scan only). Codebase setup may create repository config first. GitHub Agentic Workflows follow the unattended exception in `core/framework-rules.md` Rule 1. |
 | 5 | Understand the task and route it | `core/registry.md` (routing table) |
 | 6 | Identify responsible agents and their order | `core/registry.md`, `core/collaboration.md` if more than one agent |
 | 7 | Load only those agents | `agents/<agent-id>.md` |
